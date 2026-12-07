@@ -129,3 +129,9 @@ Time of confirmation: 2026-11-24 18:58 (Europe/Rome). The depositary quotes the 
 > Ora: 20:06
 
 Time of confirmation: 2026-11-24 20:06 (Europe/Rome). The depositary quotes the 16-character fingerprint; full SHA-256 of `protocol/paper4/E14.md` at commit e1d0716 (tag `paper4-E14-20261124`): a04f49a13fbdd45edc8df94515fa8afab2bd5c86901f51df4db489077f6a8ea9. Fingerprint and commit match. No C0.2 or C1 training took place before this time.
+
+## E14bench.md — signed, deposited 2026-12-07
+
+> Confermo la ricezione della nota E14bench.md (commit `7bde389`, impronta `4d03c46d0e35092d`). Ora 08:59.
+
+Time of confirmation: 2026-12-07 08:59 (Europe/Rome). The depositary calls the protocol a note and quotes the 16-character fingerprint; full SHA-256 of `protocol/paper4/E14bench.md` at commit 7bde389 (tag `paper4-E14bench-20261207`): 4d03c46d0e35092d29fcf8efaac7037a131914325f1402434c2bb46bf0fa5ee9. Fingerprint and commit match. The trial had not started before this time; extensions and final fits of E14 remain suspended.
