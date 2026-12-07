@@ -1,0 +1,7 @@
+nohup: input ignorato
+sequential J1: 596 s, 0.820 s/update net, validation 14.6 s, peak 5.49 GiB
+sequential J2: 565 s, 0.773 s/update net, validation 14.0 s, peak 5.17 GiB
+concurrent J1: 1278 s (own clock 1276 s), 1.768 s/update net, validation 31.8 s, peak 5.49 GiB
+concurrent J2: 1248 s (own clock 1246 s), 1.709 s/update net, validation 30.7 s, peak 5.17 GiB
+T_seq 1161 s, T_par 1278 s, gain G = 0.908; reproducible: True; at the campaign cadence (12 000 updates, 24 validations): 2.75 h per fit sequential, 6.11 h per pair concurrent, G_cal = 0.900
+-> /home/gadevito/paper4/paper4/runs/e14_bench.json da2084344926d513 complete

@@ -1,0 +1,2 @@
+/home/gadevito/paper4/paper4/code/p4b.py:367: RuntimeWarning: Mean of empty slice
+  sm = np.nanmean(np.where(np.isfinite(ht), ht, np.nan), 1)
